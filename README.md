@@ -348,7 +348,7 @@ pytesseract   # optional, for text reading
 
 **Mayank**
 B.Tech (Computer Science, IoT specialization)
-🔗 GitHub: `https://github.com/<your-username>` · LinkedIn: `https://linkedin.com/in/<your-profile>`
+🔗 LinkedIn: `https://linkedin.com/in/thakurmayanksingh`
 
 ---
 
